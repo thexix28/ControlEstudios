@@ -1,0 +1,83 @@
+
+
+.contenedor-materias
+{
+    display: grid;
+    grid-template-columns: repeat(12, 1fr);
+    width: 90%;
+    max-width: 1100px;
+}
+
+.materia
+{
+    display: block;
+    
+    background-color: white;
+    padding: 1rem;
+    grid-column: 3/12;
+    width: 100%;
+    border-radius: 0.375rem;
+    margin-bottom: 20px;
+    
+}
+
+.materia p
+{
+    color: black;
+    
+}
+
+.titulo-materia
+{
+    font-size: x-large;
+}
+
+.escogida
+{
+    background-color: #cfe2ff;
+}
+
+.boton
+{
+    grid-column: 3/12
+}
+
+input[type="checkbox"]
+{
+    display: none !important;
+}
+
+.materia:hover
+{
+    cursor: pointer;
+}
+
+.alerta
+{
+    grid-column: 3/12;
+    margin-bottom: 30px;
+    text-align: center;
+    /*font-weight: bold;*/
+}
+
+@media screen and (max-width: 576px)
+{
+    .contenedor-materias
+    {
+        width: 100%;
+    }
+
+    .materia
+    {
+        grid-column: 1/-1;
+    }
+
+    .alerta
+    {
+        grid-column: 1/-1;
+    }
+
+    .boton{
+        grid-column : 1/-1
+    }
+}

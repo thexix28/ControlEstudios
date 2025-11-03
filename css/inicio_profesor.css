@@ -1,0 +1,51 @@
+.contenedor-materias
+{
+    display: grid;
+    grid-template-columns: repeat(12, 1fr);
+    width: 90%;
+    max-width: 1100px;
+}
+
+
+
+
+
+
+
+.materia
+{
+    display: block;
+    
+    background-color: white;
+    padding: 1rem;
+    grid-column: 3/12;
+    width: 100%;
+    border-radius: 0.375rem;
+    margin-bottom: 30px;
+    
+}
+
+.materia p
+{
+    color: black;
+    
+}
+
+.titulo-materia
+{
+    font-size: x-large;
+}
+
+
+@media screen and (max-width: 576px)
+{
+    .contenedor-materias
+    {
+        width: 100%;
+    }
+
+    .materia
+    {
+        grid-column: 1/-1;
+    }
+}

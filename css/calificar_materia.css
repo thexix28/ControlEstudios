@@ -1,0 +1,43 @@
+
+td
+{
+    width: 30px;
+}
+
+input[type=number]::-webkit-inner-spin-button,
+input[type=number]::-webkit-outer-spin-button {
+    -webkit-appearance: none;
+    margin: 0;
+}
+.nota
+{
+    width: 100%;
+    border: 1px solid grey;
+
+}
+
+.invalido
+{
+    border-color: red;
+}
+
+.nota:focus
+{
+    outline: none;
+}
+
+.contenedor-botones
+{
+    display: flex;
+    justify-content: center;
+    gap: 5px;
+}
+
+.alerta
+{
+    margin: auto;
+    width: 100%;
+    margin-bottom: 20px;
+    max-width: 90%;
+    
+}

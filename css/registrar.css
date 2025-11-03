@@ -1,0 +1,185 @@
+:root{
+
+    --colorprincipal: #30a5ff;
+    --verdealcaldia: #7bbb23;
+
+}
+
+
+
+.montserrat  {
+    font-family: "Montserrat", sans-serif;
+    font-optical-sizing: auto;
+    
+}
+
+*{
+
+    font-family: "Montserrat", sans-serif;
+
+}
+  
+
+.contenedor-form{
+
+    display: flex;
+    height: 100vh;
+
+}
+
+.fondo{
+
+    width: 60%;
+    background-image: url(../imagenes/2150104999.jpg);
+    background-size: cover;
+    background-position: right;
+    
+
+}
+
+.formulario{
+
+    width: 40%;
+    padding: 60px;
+    display: flex;
+    align-items: center;
+    position: relative;
+
+}
+
+
+
+.formulario--form{
+
+    width: 100%;
+
+}
+
+.titulo{
+
+    font-weight: 800;
+    margin-bottom: 40px;
+    font-size: 35px;
+    color: var(--colorprincipal);
+
+}
+
+.botones{
+
+    background: var(--colorprincipal);
+    border: none;
+    text-transform: uppercase;
+    font-weight: 600;
+    padding: 10px 40px;
+    margin-top: 20px;
+    border-radius: 40px;
+
+}
+
+.botones:hover{
+
+    background: var(--verdealcaldia);
+    color: rgb(255, 255, 255);
+
+}
+
+.logo{
+
+    position: absolute;
+    border-radius: 50%;
+    height: 150px;
+    padding: 20px;
+
+}
+
+.capa-de-fondo{
+
+    height: 100%;
+    width: 100%;
+    background: rgba(0, 0, 0, 0.5);
+
+}
+
+.mb-3 input{
+
+    border: 2px solid rgb(216, 216, 216);
+    border-radius: 40px;
+    margin-top: 0px;
+    padding: 10px 20px;
+
+}
+
+.mb-3 input:focus{
+
+    box-shadow: 0px 0px 05px 0 var(--colorprincipal);
+    border: 2px solid var(--colorprincipal);
+
+}
+
+.cabecera-input{
+
+    font-weight: 600;
+    color: var(--colorprincipal);
+    text-transform: uppercase;
+
+}
+
+
+
+@media only screen and (max-width: 800px){
+
+    .contenedor-form{
+
+        display: flex;
+        height: 100vh;
+        flex-direction: column;
+    
+    }
+    
+    .fondo{
+
+        width: 100%;
+        height: 350px;
+        position: relative;
+    
+    }
+
+    .formulario{
+
+        width: 100%;
+        height: 50vw;
+        padding: 20px !important;
+        padding-top: 0px !important;
+        max-height: 100%;
+        padding: 60px;
+        display: flex;
+        align-items: baseline;
+        position: relative;
+    
+    }
+
+    .formulario--form{
+
+        padding-top: 80px;
+        width: 100%;
+        height: fit-content;
+    
+    }
+
+
+
+    .logo{
+
+        position: absolute;
+        border-radius: 50%;
+        height: 250px;
+        padding: 20px;
+        top: 0;
+        left: 0;
+        right: 0;
+        bottom: 0;
+        margin: auto;
+
+    }
+
+}
